@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- CSS da Home Original -->
+    <link rel="stylesheet" href="../css/variaveis.css" />
+    <link rel="stylesheet" href="../css/global.css" />
+    <link rel="stylesheet" href="../css/pgs-header.css" />
+    <link rel="stylesheet" href="../css/pages/home.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" type="image/svg+xml" href="../img/Group.svg" />
+
+    <!-- CSS da Tela de Humor (Continuação) -->
+    <!-- Ajustei o caminho de ./ para ../ para manter o padrão da página Home -->
+    <link rel="stylesheet" href="../css/style.css" />
+
+    <title>Equilíbra - Home e Diário</title>
+  </head>
+  <body>
+    <!-- ================= NAVBAR ================= -->
+    <nav class="navbar" id="navbar">
+      <div class="nav-right">
+        <button class="btn-theme" id="themeBtn" aria-label="Alternar tema">
+          <span id="themeIcon" aria-hidden="true">🌙</span>
+          <span id="themeLabel">Modo noturno</span>
+        </button>
+        <div class="avatar-chip">
+          <span class="avatar-icon">🧑‍💻</span>
+          <span class="avatar-name">Daniel</span>
+        </div>
+        <button
+          class="hamburger hamburger-nav"
+          id="hamburger"
+          aria-label="Menu"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="home.html" class="nav-link">Início</a></li>
+        <li><a href="gastos.html" class="nav-link active">Gastos</a></li>
+        <li><a href="metas.html" class="nav-link">Metas</a></li>
+        <li><a href="planejamento.html" class="nav-link">Planejamento</a></li>
+        <li><a href="grafico.html" class="nav-link">Gráficos</a></li>
+        <li><a href="emocional.html" class="nav-link">Emocional</a></li>
+        <li><a href="padroes.html" class="nav-link">Padrões</a></li>
+      </ul>
+
+      <a class="nav-logo" href="home.html">
+        <img
+          src="../img/icons/icon-logo.svg"
+          alt="Logo Equilíbra"
+          class="logo-img"
+        />
+        Equilíbra
+      </a>
+    </nav>
+
+    <!-- ================= PARTE 1: CONTEÚDO HOME ================= -->
+    <section id="inicio">
+      <div class="section-1">
+        <section class="section-1-content">
+          <h2>
+            Como você está se sentindo em relação ao<br />
+            seu dinheiro hoje?
+          </h2>
+<div class="cards-sentimentos">
+            <a href="emocional.html" class="card-sentimento">
+              <p>
+                🤑 <br />
+                Muito bem, no controle
+              </p>
+            </a>
+            <a href="emocional.html" class="card-sentimento">
+              <p>
+                😬 <br />
+                Preocupada
+              </p>
+            </a>
+            <a href="emocional.html" class="card-sentimento">
+              <p>
+                😵<br />
+                Confusa
+              </p>
+            </a>
+            <a href="emocional.html" class="card-sentimento">
+              <p>
+                😌 <br />
+                Tranquila
+              </p>
+            </a>
+            <a href="emocional.html" class="card-sentimento">
+              <p>
+                🙂<br />
+                Estável
+              </p>
+            </a>
+            <a href="emocional.html" class="card-sentimento">
+              <p>
+                🤔<br />
+                Pensativa
+              </p>
+            </a>
+            <a href="emocional.html" class="card-sentimento">
+              <p>
+                💸<br />
+                Gastando demais
+              </p>
+            </a>
+            <a href="emocional.html" class="card-sentimento">
+              <p>
+                😭 <br />
+                Sobrevivendo
+              </p>
+            </a>
+          </div>
+        </section>
+      </div>
+
+      <div class="section-2">
+        <section class="section2-content">
+          <div class="card-section2">
+            <img src="../img/home/card1.svg" alt="" />
+            <a href="gastos.html" style="width: 100%; display: flex; justify-content: center;">
+              <button>Registrar Hoje</button>
+            </a>
+          </div>
+          <div class="card-section2">
+            <img src="../img/home/card2.svg" alt="" />
+            <a href="metas.html" style="width: 100%; display: flex; justify-content: center;">
+              <button>Criar Meta</button>
+            </a>
+          </div>
+          <div class="card-section2">
+            <img src="../img/home/card3.svg" alt="" />
+            <a href="grafico.html" style="width: 100%; display: flex; justify-content: center;">
+              <button>Registrar Hoje</button>
+            </a>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <!-- ================= PARTE 2: CONTINUAÇÃO (ANTIGO INDEX) ================= -->
+    <section id="diario">
+      <!-- Ajustei o caminho da imagem de ./ para ../ -->
+      <img
+        src="../img/home/bonecolateral.svg"
+        alt="iconceboneca"
+        class="iconeimg"
+      />
+
+      <div class="card-container">
+        <h1 class="pergunta" id="label-diario">
+          Nos conte como foi o seu dia hoje:
+        </h1>
+
+        <form id="emocionalForm" class="content">
+          <div class="mood-grid">
+            <button class="mood-btn" data-mood="otimo" type="button"><span>😌</span> Ótimo</button>
+            <button class="mood-btn" data-mood="bem" type="button"><span>🙂</span> Bem</button>
+            <button class="mood-btn" data-mood="neutro" type="button"><span>😐</span> Neutro</button>
+            <button class="mood-btn" data-mood="ansioso" type="button"><span>😰</span> Ansioso</button>
+            <button class="mood-btn" data-mood="mal" type="button"><span>😔</span> Mal</button>
+            <button class="mood-btn" data-mood="exagero" type="button"><span>🤯</span> Exagero</button>
+          </div>
+
+          <div class="input-area">
+            <textarea
+              id="emocionalTexto"
+              class="area-texto-diario"
+              aria-labelledby="label-diario"
+              placeholder="Digite aqui como se sentiu hoje com as suas finanças..."
+            ></textarea>
+
+            <button type="submit" class="save-btn">Salvar</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+        <!-- ================= PARTE 3: reflexáo ================= -->
+<section class="padroes-emocionais-sec">
+      <h2 class="titulo-padroes">Padrões Emocionais e Reflexões</h2>
+
+      <div class="reflexoes-top">
+        <div class="reflexoes-card-resumo">
+          <h3>Resumo da Semana</h3>
+          <p>Seu humor mais usado: <span class="destaque">Feliz</span></p>
+          
+          <div class="blob blob-1"></div>
+          <div class="blob blob-2"></div>
+        </div>
+
+        <div class="reflexoes-btn-wrapper">
+          <a href="grafico.html" class="btn-ver-grafico">Ver gráfico</a>
+        </div>
+
+       <!-- <div class="reflexoes-img-wrapper">
+          <img src="../img/home/freepik--Character--inject-80.svg" alt="Personagem com celular">
+        </div>-->
+      </div>
+
+      <div class="emocoes-frequentes-container">
+        <h3 class="emocoes-titulo">Emoções mais frequentes</h3>
+        
+        <div class="emocoes-box">
+          <div class="emocao-item">
+            <div class="emocao-circle">🙂</div>
+            <div class="emocao-label">Estável</div>
+          </div>
+          <div class="emocao-item">
+            <div class="emocao-circle">😌</div>
+            <div class="emocao-label">Tranquila</div>
+          </div>
+          <div class="emocao-item">
+            <div class="emocao-circle">🤑</div>
+            <div class="emocao-label">No controle</div>
+          </div>
+          <div class="emocao-item">
+            <div class="emocao-circle">🤔</div>
+            <div class="emocao-label">Pensativa</div>
+          </div>
+          <div class="emocao-item">
+            <div class="emocao-circle">😬</div>
+            <div class="emocao-label">Preocupada</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PARTE 4: reflexáo ================= -->
+    <section>
+      <div class="container">
+        <div class="img-icone">
+          <img
+            src="../img/home/freepik--Character--inject-66.svg"
+            alt="Ilustração de pessoa sentada mexendo no celular"
+          />
+        </div>
+        <div class="card">
+          <header class="card-titulo">
+            <span class="badge">Reflexão</span>
+          </header>
+          <div class="card-body">
+            <div class="input-group">
+              <p>Como me senti ao gastar por impulso?</p>
+            </div>
+
+            <div class="input-group">
+              <p>Quais aprendizados eu tive ao economizar hoje?</p>
+            </div>
+
+            <div class="input-group notes">
+              <p>Anotações: <span class="line"></span></p>
+
+              <div class="input-area">
+                <textarea
+                  class="area-anotacao"
+                  aria-labelledby="label-diario"
+                ></textarea>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PARTE 5: footer ================= -->
+    <footer class="footer-equilibra">
+      <p class="texto">
+        Aplicativo de diário financeiro desenvolvido para ajudar usuários a
+        registrar seus gastos, definir metas e refletir melhor sobre suas
+        finanças.
+      </p>
+
+      <nav class="footer-nav">
+        <a href="#">Contato</a>
+        <a href="#">Suporte</a>
+        <a href="#">Termos de uso</a>
+        <a href="#">Política de privacidade</a>
+      </nav>
+
+      <div class="footer-logo">© 2026 Equilibra - Projeto acadêmico</div>
+    </footer>
+    <script src="../js/theme.js"></script>
+    <script type="module" src="../js/app.js"></script> </body>
+  </body>
+</html>
